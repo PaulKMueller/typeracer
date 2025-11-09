@@ -1,0 +1,14 @@
+[workspace]
+authors = ["PaulKMueller <paulkonstantinmueller@gmail.com>"]
+channels = ["conda-forge"]
+name = "typeracer"
+platforms = ["osx-arm64"]
+version = "0.1.0"
+
+[tasks]
+
+[dependencies]
+matplotlib = ">=3.10.7,<4"
+ipykernel = ">=7.1.0,<8"
+pandas = ">=2.3.3,<3"
+scikit-learn = ">=1.7.2,<2"
